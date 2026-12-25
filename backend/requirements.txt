@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymupdf
+langchain-text-splitters
+chromadb
+groq
+python-dotenv
+pytest
+httpx
+tokenizers<1.0
