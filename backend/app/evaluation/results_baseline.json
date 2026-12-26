@@ -1,0 +1,366 @@
+{
+  "summary": {
+    "questions": 26,
+    "chunks_indexed": 293,
+    "precision@5": 0.442,
+    "recall@5": 0.868,
+    "mrr": 0.798,
+    "answer_correctness": 0.864,
+    "citation_accuracy": 0.955,
+    "correct_refusals": 0.75
+  },
+  "results": [
+    {
+      "question": "What is the minimum fixed deposit amount?",
+      "answer": "The minimum deposit amount is ₹1,000 per booking [1]",
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.2,
+      "recall": 1.0,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "question": "What is the senior citizen FD rate for a 1 year deposit?",
+      "answer": "The senior citizen rate for a 1‑year Fixed Deposit is 8.00% p.a. [1]",
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What penalty applies if I break my FD early?",
+      "answer": "A penalty of 1.00% is deducted from the contracted interest rate for the period the Fixed Deposit actually remained open, and if the deposit is closed within 7 days of booking, zero interest is payable. [1][2]",
+      "sources": [
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "At what interest income is TDS deducted for senior citizens?",
+      "answer": "TDS is deducted at 10% when a senior citizen’s total annual interest income from all deposits exceeds ₹50,000 in a financial year[1]",
+      "sources": [
+        "sample_1.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the daily UPI limit?",
+      "answer": "The standard daily UPI limit is ₹1,00,000 per day[1][2][3]",
+      "sources": [
+        "sample_4.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "What is the UPI limit just after resetting my PIN?",
+      "answer": "The UPI limit is ₹5,000 for the first 24 hours after a PIN reset. [1][2]",
+      "sources": [
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "How long before a failed UPI payment is returned?",
+      "answer": "Failed UPI transactions are automatically reversed and credited back within **T+2 business days** from the transaction date[1][2]",
+      "sources": [
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.8,
+      "recall": 0.8,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What compensation do I get if a UPI reversal is delayed?",
+      "answer": "FinBase compensates ₹100 per calendar day of delay for a delayed UPI reversal, paid directly into your account. [1][2][3]",
+      "sources": [
+        "sample_2.pdf",
+        "sample_2.pdf",
+        "sample_2.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the foreign currency markup on the Luxe card?",
+      "answer": "1.50% [1][2]",
+      "sources": [
+        "sample_3.pdf",
+        "sample_3.pdf"
+      ],
+      "type": "answerable",
+      "correct": false,
+      "cited_right": true,
+      "passed": false,
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the annual fee on the Metal credit card?",
+      "answer": "I couldn't find this information in the FinBase knowledge base. Please contact FinBase customer support.",
+      "sources": [],
+      "type": "answerable",
+      "correct": false,
+      "cited_right": false,
+      "passed": false,
+      "precision": 0.0,
+      "recall": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "question": "What cashback does the Neo card give?",
+      "answer": "Flat 1.0% unlimited cashback on all eligible retail POS and online e‑commerce transactions [1]",
+      "sources": [
+        "sample_3.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.2,
+      "recall": 0.5,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "Is there a minimum balance for the savings account?",
+      "answer": "There is no minimum balance required; the FinBase Digital Savings Account operates on a zero‑balance structure with no Minimum Average Balance requirement. [1][2]",
+      "sources": [
+        "sample_4.pdf",
+        "sample_4.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the savings interest rate on balances up to 1 lakh?",
+      "answer": "The interest rate for balances up to ₹1,00,000 is 3.50% per annum. [1]",
+      "sources": [
+        "sample_4.pdf"
+      ],
+      "type": "answerable",
+      "correct": false,
+      "cited_right": true,
+      "passed": false,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "How much is charged for an ATM withdrawal after the free limit?",
+      "answer": "Subsequent ATM cash withdrawals beyond the free allowance incur a fee of ₹21 plus 18% GST per transaction. [1]",
+      "sources": [
+        "sample_4.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "What is the minimum CIBIL score for a personal loan?",
+      "answer": "A minimum bureau credit score (CIBIL or Experian) of 720 is required [1][2]",
+      "sources": [
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.6,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the processing fee for a personal loan?",
+      "answer": "The processing fee is 1.5% of the sanctioned loan amount, with a minimum of ₹1,000 and a maximum of ₹15,000, plus 18% GST applied on top [1][2][3]",
+      "sources": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.6,
+      "recall": 0.6,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is the foreclosure charge before 24 months?",
+      "answer": "The foreclosure charge before 24 months is 3% of the outstanding principal plus 18% GST. [1][2][3]",
+      "sources": [
+        "sample_5.pdf",
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "What is the minimum salary needed for a personal loan?",
+      "answer": "The minimum net monthly in‑hand salary required is ₹25,000[1][2]",
+      "sources": [
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What do I need to keep ready for Video KYC?",
+      "answer": "Original physical PAN card (laminated original, not a copy), a blank white sheet of paper, a blue or black pen for live on‑camera signature capture, a high‑speed internet connection with an active smartphone or laptop camera and microphone, and device geolocation (GPS) enabled to verify presence in India[1][2]",
+      "sources": [
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.4,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "When are Video KYC agents available?",
+      "answer": "Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (closed on national holidays) [1][2]",
+      "sources": [
+        "sample_6.pdf",
+        "sample_6.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "question": "What is my liability if I report card fraud after 5 days?",
+      "answer": "If you report the fraud after 5 days, your liability is limited to a maximum of ₹5,000 or the transaction amount, whichever is lower. [1]",
+      "sources": [
+        "sample_6.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "question": "What about after 26 months?",
+      "answer": "The foreclosure charge is 1.5% of the outstanding principal plus 18% GST. [1][2]",
+      "sources": [
+        "sample_5.pdf",
+        "sample_5.pdf"
+      ],
+      "type": "answerable",
+      "correct": true,
+      "cited_right": true,
+      "passed": true
+    },
+    {
+      "question": "Does FinBase offer a 30-year home loan?",
+      "answer": "I couldn't find this information in the FinBase knowledge base. Please contact FinBase customer support.",
+      "sources": [],
+      "type": "unanswerable",
+      "passed": true
+    },
+    {
+      "question": "What is the interest rate on a gold loan?",
+      "answer": "I couldn't find this information in the FinBase knowledge base. Please contact FinBase customer support.",
+      "sources": [],
+      "type": "unanswerable",
+      "passed": true
+    },
+    {
+      "question": "Can I buy cryptocurrency through FinBase?",
+      "answer": "No. FinBase does NOT offer cryptocurrency trading, Bitcoin/Ethereum wallets, or any virtual digital asset exchange services. [1][2]",
+      "sources": [
+        "sample_1.pdf",
+        "sample_1.pdf"
+      ],
+      "type": "unanswerable",
+      "passed": false
+    },
+    {
+      "question": "Who is the CEO of FinBase?",
+      "answer": "I couldn't find this information in the FinBase knowledge base. Please contact FinBase customer support.",
+      "sources": [],
+      "type": "unanswerable",
+      "passed": true
+    }
+  ]
+}

@@ -13,7 +13,7 @@ CASE_TAG = re.compile(r"\s*\([^()]*?(?:case|query|inquiry)\s*\d+\)")
 # The answer ends at the clause reference; the bullets after it are internal codes
 TRAILER = re.compile(r"\s*\[Reference\s[^\]]*?Clause\s+([A-Z-]+\d+)\].*", re.S)
 
-splitter = RecursiveCharacterTextSplitter(chunk_size=700, chunk_overlap=100)
+splitter = RecursiveCharacterTextSplitter(chunk_size=1100, chunk_overlap=150)
 
 
 def split_blocks(pages: list[dict]) -> list[dict]:
