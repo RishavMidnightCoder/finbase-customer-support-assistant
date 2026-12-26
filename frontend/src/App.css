@@ -1,0 +1,18 @@
+.app { max-width: 760px; height: 100dvh; margin: 0 auto; display: flex; flex-direction: column; background: #fff; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; background: #0b3d91; color: #fff; }
+header h1 { font-size: 1.2rem; }
+header p { font-size: 0.8rem; opacity: 0.85; }
+button { cursor: pointer; border: 1px solid #0b3d91; border-radius: 8px; padding: 8px 14px; background: #fff; color: #0b3d91; }
+button:disabled { opacity: 0.5; cursor: default; }
+main { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.suggestions { display: grid; gap: 8px; margin: auto 0; }
+.suggestions h2 { font-size: 1.1rem; text-align: center; }
+.message { max-width: 85%; padding: 10px 14px; border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.message.user { align-self: flex-end; background: #0b3d91; color: #fff; }
+.message.assistant { align-self: flex-start; background: #f0f3f8; }
+.message.unknown { background: #fff6e0; border: 1px solid #e8b84a; }
+.sources { list-style: none; padding: 0; margin-top: 10px; display: grid; gap: 6px; font-size: 0.8rem; white-space: normal; }
+.sources li { background: #fff; border-left: 3px solid #0b3d91; padding: 6px 8px; display: grid; }
+.error { color: #a4161a; background: #fdecec; padding: 10px; border-radius: 8px; }
+form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #dde3ec; }
+input { flex: 1; min-width: 0; padding: 10px; border: 1px solid #c5cede; border-radius: 8px; }
